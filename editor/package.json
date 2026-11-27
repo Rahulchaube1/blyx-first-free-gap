@@ -1,0 +1,28 @@
+{
+  "name": "blyx-first-free-gap",
+  "displayName": "First Free Gap for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Find the first start time that fits a duration past sorted, possibly overlapping reservations. Ignore empty reservations.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/first_free_gap.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-first-free-gap.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

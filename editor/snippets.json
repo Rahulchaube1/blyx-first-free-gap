@@ -1,0 +1,12 @@
+{
+  "first_free_gap": {
+    "prefix": "first_free_gap",
+    "body": "first_free_gap(${1:starts}, ${2:ends}, ${3:earliest}, ${4:duration})",
+    "description": "First Free Gap \u00b7 Find the first start time that fits a duration past sorted, possibly overlapping reservations. Ignore empty reservations."
+  },
+  "Import first_free_gap": {
+    "prefix": "use_first_free_gap",
+    "body": "use vendor::first_free_gap::first_free_gap;",
+    "description": "Import the installed First Free Gap module"
+  }
+}
